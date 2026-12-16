@@ -1,0 +1,32 @@
+/* Beta 2.0 mobile additions: preserve existing interactive and print layouts. */
+@media screen{
+ html{scroll-padding-top:20px}
+ body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+ header{padding:14px clamp(12px,3vw,26px);gap:8px;background:#483164}
+ header>div:first-child{flex-basis:100%;min-width:0}header>div:first-child b{font-size:clamp(19px,3vw,27px)}
+ header small{font-size:13px}header button{font-size:14px;min-height:44px}
+ header span{font-size:13px}#home09,#settings17,section{max-width:calc(100% - 16px)}
+ #mobile20{background:white;border-radius:14px;margin:10px 16px;padding:14px;color:#30233c}
+ #mobile20 h2{font-size:20px;margin:0 0 10px}
+ #mobile20 .quick20{display:flex;flex-wrap:wrap;gap:8px}
+ #mobile20 button,#mobile20 a{font-size:16px}
+ #mobile20 a{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;padding:10px 15px;border:1px solid #b6a7c6;border-radius:8px;color:#30233c;background:white}
+ #mobile20 details{margin-top:12px}#mobile20 input,#mobile20 textarea,#mobile20 select{width:100%;max-width:520px;margin-bottom:10px;padding:10px;background:white;border:1px solid #b6a7c6;border-radius:8px;font-size:16px}
+ #mobile20 label{display:block;font-weight:bold;margin:6px 0}
+ #mobile20 canvas{max-width:100%;height:auto;display:block;margin:10px 0}
+ #mobile20 #share20{background:#f4eff8;padding:12px;border-radius:10px}
+ #mobile20 #url20{width:100%;max-width:none}
+ #mobile20 .notice20{font-size:14px;line-height:1.45;margin:10px 0;color:#695b72}
+ #mobile20 .status20{font-size:14px;overflow-wrap:anywhere}
+ main{grid-template-columns:minmax(0,270px) minmax(0,1fr)}
+ main>*{min-width:0}section,article,aside{overflow-wrap:anywhere}
+ .stage{max-width:100%;min-width:0;min-height:240px}
+ .stage img{max-width:100%}
+ .group09 button{white-space:normal;max-width:100%}
+ .group09>div{display:flex;align-items:center;gap:4px}.group09>div button:first-child{min-width:0;flex:1;text-align:left}.group09>div button:nth-child(2){flex:0 0 44px;padding:8px}
+ .deck{grid-template-columns:repeat(5,minmax(0,1fr))}
+ button,input,select,textarea{touch-action:manipulation}canvas{touch-action:none}
+ @media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.stage{height:clamp(200px,44dvh,450px);min-height:200px;overflow:auto}.stage .letter,.stage .word,.stage .tile{max-width:100%;padding:8px 14px;white-space:normal;overflow-wrap:anywhere}.grid09{grid-template-columns:minmax(0,1fr)}#mobile20{margin:8px;padding:12px}#mobile20 .quick20>*{flex:1 1 45%}#settings17{margin:8px}#home09{padding:14px}section{margin:8px!important;padding:12px!important}#class16 input{width:100%}#class16 input[type=checkbox]{width:auto}header button{flex:1 1 auto}textarea,input,select{max-width:100%;font-size:16px}table{max-width:100%;overflow-x:auto}}
+ body.student07 #mobile20,body.present09 #mobile20{display:none!important}
+}
+@media print{#mobile20{display:none!important}}

@@ -1,0 +1,13 @@
+PASS link assignment decoding, letter match, scoring and local persistence
+PASS word match and word builder
+PASS visual spelling
+PASS handwriting event logic (mock canvas)
+PASS invalid assignment rejected
+PASS local QR matrix generation
+PASS teacher/ manifest/icons/precache paths
+PASS student/ manifest/icons/precache paths
+PASS all 17 legacy non-worker scripts preserved verbatim
+All scripted checks passed. No real browser/device exercised.
+
+Syntax check: all 17 preserved legacy scripts and all new JS files parsed with Node.
+Browser test attempt: system Chromium wrapper had no executable browser installed; Playwright could not launch. No real Safari or device test was performed. Service worker assets and manifests were checked statically; actual offline relaunch remains to be verified. QR matrix generation was exercised but independent scan/readback was not available. Visual layout has not been inspected in a real browser. Full regression of legacy teaching features was not performed.
