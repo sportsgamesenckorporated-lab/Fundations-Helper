@@ -1,0 +1,37 @@
+@media screen{
+ .lesson21-top,.lesson21-drawer,#runner4:not(:empty){padding:clamp(12px,3vw,22px);margin:.75rem 0;border:1px solid #cfc0de;border-radius:12px;background:#faf7fc;min-width:0}
+ #curriculum .lesson21-top h3,#runner4 h3{margin:.15rem 0 .45rem;color:#352148;font-size:clamp(1.35rem,4vw,1.9rem)}
+ .lesson21-kicker{font-size:.78rem;letter-spacing:.12em;color:#68458a;font-weight:800;margin:0}
+ .lesson21-help{font-size:.95rem;color:#554260;margin:.45rem 0 .7rem}
+ .lesson21-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}
+ #curriculum .lesson21-choices label{display:grid;gap:.3rem;margin:0;min-width:0}
+ #curriculum .lesson21-choices select{min-height:46px;width:100%;font-size:16px;min-width:0}
+ .lesson21-controls{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.7rem}
+ .lesson21-controls button{min-height:44px;font-size:16px;line-height:1.1;padding:.55rem .7rem}
+ .lesson21-controls .lesson21-primary{background:#51346c;color:white;border-color:#51346c;font-weight:700}
+ .lesson21-controls button:disabled{opacity:.54;cursor:default}
+ .lesson21-drawer>summary{font-size:.96rem;font-weight:700;cursor:pointer;padding:.3rem 0;color:#4f316a}
+ #planner4{max-width:100%;overflow-x:auto}
+ .lesson21-sequence{font-size:.94rem;padding-left:1.45rem}
+ .lesson21-sequence [aria-current=step]{font-weight:800;color:#51346c}
+ .lesson21-notes{white-space:pre-wrap}
+ #lesson21-dock[hidden]{display:none!important}
+ #lesson21-dock{position:fixed;z-index:50;max-width:none;margin:0;left:0;right:0;bottom:0;background:#f8f2fd;color:#30233c;border-top:2px solid #77549b;border-radius:14px 14px 0 0;padding:.55rem max(.65rem,env(safe-area-inset-right)) max(.6rem,env(safe-area-inset-bottom)) max(.65rem,env(safe-area-inset-left));box-shadow:0 -4px 20px #2d20352a}
+ .lesson21-dockline{display:flex;align-items:center;justify-content:space-between;gap:.65rem;font-size:1rem}
+ .lesson21-clock{font-variant-numeric:tabular-nums;font-weight:800;padding:.2rem .45rem;border:1px solid #c6b4d8;border-radius:.4rem}
+ #lesson21-dock .lesson21-controls{margin-top:.4rem}
+ body.lesson21-active{padding-bottom:calc(145px + env(safe-area-inset-bottom))}
+ body.present09 #lesson21-dock,body.student07 #lesson21-dock{display:none!important}
+ @media (max-width:540px){.lesson21-choices{grid-template-columns:repeat(2,minmax(0,1fr))} #lesson21-dock .lesson21-controls button{font-size:.88rem;flex:1 0 auto}}
+}
+@media print{#lesson21-dock,.lesson21-top,#runner4{display:none!important}}
+@media screen{
+ .group22-setup{border-top:1px solid #ded2e8;margin-top:.95rem;padding-top:.35rem}
+ .group22-new{margin:.55rem 0;font-size:.95rem;color:#4f316a}
+ .group22-new>summary{cursor:pointer;font-weight:700}
+ .group22-new label{display:flex;flex-direction:column;gap:.25rem}
+ .group22-new input{max-width:24rem;min-height:44px;font-size:16px;padding:.45rem;border:1px solid #b6a7c6;border-radius:8px;background:white}
+ .group22-new button{min-height:44px}
+ .group22-dock-select{min-height:44px;max-width:9rem;color:#30233c;font-size:16px;padding:.4rem}
+ @media(max-width:540px){.group22-dock-select{max-width:9.5rem;min-width:6.5rem}}
+}

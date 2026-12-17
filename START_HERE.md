@@ -1,5 +1,20 @@
-# Fundations ITA • Beta 2.0
-## iPhone / iPad pilot build • December 16, 2026
+# Fundations ITA • Beta 2.2
+## Save and switch teaching groups
+1. Open **Daily lessons**. Pick an existing group, or expand **Add a group** to create one from your current setup. Use group labels, not student names.
+2. Set up the board and choose the group’s unit, week, and day. Click **Save group setup**. It remembers the sound deck, practice words, board mode, card size, trick words, sentences, selected lesson slot, and classroom display options.
+3. Next time, select the group from the **Group** dropdown. Its saved setup loads immediately. Click **Start saved lesson** when you're ready. To create or revise the actual group lesson, use **Edit plan → Save daily lesson**.
+4. While teaching, you can also switch from the dropdown in the bottom controls. An unfinished lesson pauses and can be resumed while that tab stays open. Completion is recorded separately for each group.
+5. Group setups save in the same browser data as your plans, and the existing toolkit backup includes them. When moving from a different file location or browser, export a backup from the previous copy and restore it in this one. Do not upload a backup file to a website.
+
+## Teacher lesson screen update
+- Open **Daily lessons** from Classroom quick access. Select the unit, week, day and group, or choose **Load today’s lesson**. The app shows the number of activities and total planned minutes.
+- **Start saved lesson** opens the first activity. **Edit plan** expands the existing teacher editor. Save before teaching. The weekly planner and calendar are under their own expandable section.
+- Use the pinned controls to move between activities without scrolling back to the lesson editor. The countdown is optional: start, pause or reset it without changing steps. Reaching zero never advances a lesson automatically.
+- Open **Lesson steps** to see the sequence and, if saved, expand **Teacher notes**. The pinned teacher bar is hidden in the dedicated student layout and Smartboard mode. Do not mirror the whole teacher tab if private notes are open.
+- **Complete lesson** records completion in the weekly planner. An active run does not survive reloading; saved lesson plans and completed lessons do.
+- On a computer, extract the whole ZIP and open **index.html** in a desktop browser for a quick test. To keep browser saves predictable or test offline installation, use the localhost method below. On a school device, use only an approved private host for the teacher app. Nothing in this update was published.
+- Back up with the existing export before switching copies. Browser saves stay on their old browser/address until transferred through the existing backup workflow. Teacher data keys and the separate student app were not changed.
+
 
 This is the original Beta 1.7 teacher web app upgraded for installation and classroom use. The original source was retained, including its existing curriculum/resources, teaching board, planning, assessments, printable materials, local backup, display presets, and independent practice. The new Letter Lab student app in the student/ directory is an independent, generic practice tool (not an official Wilson product); it has its own icon, manifest and offline worker.
 
